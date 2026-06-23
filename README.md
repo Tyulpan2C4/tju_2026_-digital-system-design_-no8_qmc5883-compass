@@ -5,7 +5,7 @@
 ![Display](https://img.shields.io/badge/LCD-ST7789-orange)
 ![Sensor](https://img.shields.io/badge/Magnetometer-QMC5883L-red)
 ![Sensor](https://img.shields.io/badge/IMU-MPU6050-purple)
-![Version](https://img.shields.io/badge/Version-V1.0-success)
+![Version](https://img.shields.io/badge/Version-V1.0-success) 
 
 ---
 
